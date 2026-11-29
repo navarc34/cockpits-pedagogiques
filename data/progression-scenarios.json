@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "meta": {
-    "arrete": "2026-11-17",
+    "arrete": "2026-11-29",
     "source": "Documents pédagogiques et décisions à intégrer après validation",
-    "revision": "2026-11-22.1",
+    "revision": "2026-11-29.2",
     "regle": "Une proposition d'assistant IA ne remplace jamais un cap pédagogique validé."
   },
   "cours": {

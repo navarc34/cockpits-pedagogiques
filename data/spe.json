@@ -8,12 +8,12 @@
     "couleur": "#5b7150",
     "sourcePronote": "Export Pronote du 15/11/2026 (dossier ____EDT_EXPORTS_PRONOTE de la spécialité)",
     "sourceBudget": "Créneaux de l'agenda Google, année scolaire 2026-27 (2 h par créneau)",
-    "arrete": "2026-11-17"
+    "arrete": "2026-11-29"
   },
   "budget": {
     "total": 134,
-    "consomme": 36,
-    "aVenir": 98,
+    "consomme": 42,
+    "aVenir": 92,
     "unite": "h"
   },
   "priorites": {
@@ -36,10 +36,11 @@
         "fait": true
       },
       {
-        "txt": "Élaborer le programme de révision du CR4 (intégrer les coordonnants vus sur Didon, tableau des principaux coordonnants) — les élèves demandent plus de temps pour réviser",
-        "echeance": "avant le CR4",
+        "txt": "Statuer sur le CR4 (annoncé pour le 23/11, non mentionné dans la séance publiée) et rendre les copies",
+        "echeance": "30/11",
         "fait": true,
-        "urgent": true
+        "urgent": true,
+        "dateEcheance": "2026-11-30"
       },
       {
         "txt": "Concevoir la petite app de mythologie devenue nécessaire pour les contrôles rituels (noms grecs et latins des divinités, notes de l'édition GF de l'Énéide)",
@@ -48,10 +49,11 @@
         "urgent": true
       },
       {
-        "txt": "Bâtir la trace écrite Séq. 1 « prince idéal / Auguste » : cours simple en 2-3 points (laius Romulus, auctoritas, Rosanvallon + corpus des figures du prince, Suétone) + fiche complète avant le DS2",
-        "echeance": "nov.",
+        "txt": "Rédiger la trace écrite Séq. 1 « prince idéal / Auguste » + préciser les attendus pour le DS (gabarit du 30/11)",
+        "echeance": "04/12",
         "fait": false,
-        "urgent": true
+        "urgent": true,
+        "dateEcheance": "2026-12-04"
       },
       {
         "txt": "Faire un point portfolio (attendu par les élèves)",
@@ -61,22 +63,40 @@
         "urgent": true
       },
       {
-        "txt": "Élaborer le sujet du DS sur l'essai",
-        "echeance": "23/11",
-        "dateEcheance": "2026-11-23",
+        "txt": "URGENT — élaborer le sujet du DS séquence 1 (avec essai) — DS le 07/12",
+        "echeance": "07/12",
+        "dateEcheance": "2026-12-04",
         "fait": false,
         "urgent": true
       },
       {
         "txt": "Prévoir une courte explication sur Janus (demande d'une élève)",
-        "echeance": "27/11",
-        "dateEcheance": "2026-11-27",
+        "echeance": "04/12",
+        "dateEcheance": "2026-12-04",
         "fait": false
       },
       {
-        "txt": "Prévoir un petit temps de méthodo sur l'essai au prochain cours",
-        "echeance": "27/11",
-        "dateEcheance": "2026-11-27",
+        "txt": "Point de méthodo sur l'essai (attendus du DS) — prévu vendredi 04/12",
+        "echeance": "04/12",
+        "dateEcheance": "2026-12-04",
+        "fait": false
+      },
+      {
+        "txt": "Récupérer les choix de portfolios sur le drive du lycée",
+        "echeance": "30/11",
+        "dateEcheance": "2026-11-30",
+        "fait": false
+      },
+      {
+        "txt": "Rendre les CR3 et CR4 en annonçant qu'ils sont comptés en bonus",
+        "echeance": "30/11",
+        "dateEcheance": "2026-11-30",
+        "fait": false
+      },
+      {
+        "txt": "Imprimer un nouveau Larentia et préparer la version prof (séance du 30/11)",
+        "echeance": "30/11",
+        "dateEcheance": "2026-11-30",
         "fait": false
       }
     ],
@@ -117,6 +137,14 @@
         "txt": "Finaliser la progression annuelle avec le big menu et les assistants IA",
         "echeance": "T2-T3",
         "urgent": true
+      },
+      {
+        "txt": "Chercher une vidéo sur Carthage / Didon (séq. 2)",
+        "echeance": "séq. 2 (gabarit du 30/11)"
+      },
+      {
+        "txt": "Chercher un texte contemporain pour clôturer la séquence 2",
+        "echeance": "séq. 2 (gabarit du 30/11)"
       }
     ],
     "long": [
@@ -206,16 +234,16 @@
       "etat": "à venir"
     },
     {
-      "date": "2026-11-23",
+      "date": "2026-11-27",
       "type": "controle",
-      "txt": "Contrôle de lecture Énéide I-IV + contrôle rituel #4 (sujets prêts le 22/11)",
-      "etat": "à venir",
+      "txt": "Contrôle de lecture Énéide I-IV (réalisé le 27/11)",
+      "etat": "réalisé",
       "id": "spe-jalon-controle-lecture-eneide"
     },
     {
-      "date": "2026-11-27",
+      "date": "2026-12-07",
       "type": "ds",
-      "txt": "DS sur la Séquence 1 — Le Prince Idéal, Auguste (avec essai, Pronote : pour le 27/11)",
+      "txt": "DS sur la Séquence 1 — Le Prince Idéal, Auguste (avec essai, Pronote : pour le 07/12)",
       "etat": "à venir",
       "id": "spe-jalon-ds-sequence-1"
     },
@@ -224,6 +252,20 @@
       "type": "lecture",
       "txt": "Vacances de Noël : lecture Énéide V-VIII (volume à décider)",
       "etat": "à venir"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "controle",
+      "txt": "Contrôle rituel #5 : verbes 1re-2e conj. + conjonctions, parfait actif, mythologie (14 dieux)",
+      "etat": "à venir",
+      "id": "spe-jalon-cr5"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "controle",
+      "txt": "Contrôle (50 min) sur la séquence 2 — Didon, reine de Carthage",
+      "etat": "à venir",
+      "id": "spe-jalon-controle-seq2"
     }
   ],
   "vacances": [
@@ -819,10 +861,10 @@
       "time": "15:00",
       "hours": 2,
       "titre": "Séquence 2 — Didon, reine de Carthage : séance 2, « Didon fondatrice, de l'exil à la cité »",
-      "statut": "réalisé non publié",
+      "statut": "publié",
       "theme": "",
       "cat": "",
-      "contenu": "Point contrôle de lecture / DS séquence 1 / portfolio ; oralisation (Ecce Larentia 2.1) ; grammaire : révision cas et fonctions (Hatier p.189 ex.5 et 7 ; p.193 ex.1-3, manipulation ex.4-5) ; séance 2 de la séquence Didon.",
+      "contenu": "Choix d'un sujet de portfolio en début de séance ; séance 2 « Didon fondatrice : de l'exil à la cité » (Énée I, 360-368 et I, 423-438 ; urbs/civitas) ; grammaire : futur de l'indicatif, parfait et présent de narration.",
       "resume": "",
       "elements": [],
       "afaire": [],
@@ -832,35 +874,38 @@
       "date": "2026-11-23",
       "time": "16:00",
       "hours": 2,
-      "titre": "Contrôle rituel #4 + contrôle de lecture Énéide (chants I-IV) + Séquence 2 Didon",
-      "statut": "à saisir",
+      "titre": "Séq. 2 — Didon fondatrice (suite) : oralisation Larentia 2.1 + grammaire",
+      "statut": "réalisé non publié",
       "theme": "",
       "cat": "",
-      "contenu": "",
+      "contenu": "Travail d'oralisation et de grammaire avec Ecce Larentia chap. 2, leçon 1 ; séance 2 « Didon fondatrice : de l'exil à la cité » (supports : Byrsa, manuscrit médiéval, Timgad).",
       "resume": "",
       "elements": [],
       "afaire": [],
-      "absents": 0
+      "absents": 3
     },
     {
       "date": "2026-11-27",
       "time": "15:00",
       "hours": 2,
-      "titre": "",
-      "statut": "à saisir",
+      "titre": "Contrôle de lecture Énéide I-IV + séq. 2 : Didon fondatrice (suite)",
+      "statut": "réalisé non publié",
       "theme": "",
       "cat": "",
-      "contenu": "",
+      "contenu": "Contrôle de lecture sur les chants 1 à 4 de l'Énéide ; poursuite de la séance 2 « Didon fondatrice : de l'exil à la cité ».",
       "resume": "",
       "elements": [],
-      "afaire": [],
+      "afaire": [
+        "11/12 : CR5 (verbes colloco→uideo + conjonctions, parfait actif, mythologie : 14 dieux)",
+        "14/12 : contrôle (50 min) sur la séquence 2 — Didon"
+      ],
       "absents": 0
     },
     {
       "date": "2026-11-30",
       "time": "16:00",
       "hours": 2,
-      "titre": "",
+      "titre": "Grammaire + séq. 2 séance 2 : portfolios, trace écrite séq. 1, CR3-4 rendus en bonus",
       "statut": "à saisir",
       "theme": "",
       "cat": "",

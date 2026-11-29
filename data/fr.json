@@ -8,12 +8,12 @@
     "couleur": "#c2603f",
     "sourcePronote": "Export Pronote du 12/11/2026 (dossier ____EDT_EXPORTS_PRONOTE du cours)",
     "sourceBudget": "Créneaux de l'agenda Google, année scolaire 2026-27",
-    "arrete": "2026-11-17"
+    "arrete": "2026-11-29"
   },
   "budget": {
     "total": 99,
-    "consomme": 27,
-    "aVenir": 72,
+    "consomme": 32,
+    "aVenir": 67,
     "unite": "h"
   },
   "priorites": {
@@ -28,13 +28,13 @@
         "txt": "Corriger les copies du DS de contraction (16/11) avant le BB1",
         "echeance": "avant le 03/12",
         "dateEcheance": "2026-12-02",
-        "fait": false
+        "fait": true
       },
       {
         "txt": "Contrôles de lecture Graffigny + cursive (Ourika / Americanah)",
         "echeance": "23/11",
         "dateEcheance": "2026-11-23",
-        "fait": false
+        "fait": true
       },
       {
         "txt": "Préparer la séance inspectée IA-IPR (30/11) : grammaire, piste « la négation » + documents à présenter",
@@ -52,20 +52,20 @@
         "txt": "URGENT — fixer la date du contrôle de lecture de Rimbaud (avant les vacances de Noël)",
         "echeance": "avant Noël",
         "dateEcheance": "2026-12-11",
-        "fait": false,
+        "fait": true,
         "urgent": true
       },
       {
         "txt": "URGENT — publier la fiche grammaire (négation) sur Pronote + rituel « phrase du jour » en classe inversée (prévu séance du 23/11)",
         "echeance": "23/11",
         "dateEcheance": "2026-11-23",
-        "fait": false,
+        "fait": true,
         "urgent": true
       },
       {
-        "txt": "URGENT — rédiger l’EL2 complète et la mettre sur Pronote + Digipad (EL2 à trous, intro lettre XXXIV)",
-        "echeance": "23/11",
-        "dateEcheance": "2026-11-23",
+        "txt": "URGENT — rédiger l'EL2 complète (lettre 34) et la mettre sur Pronote + Digipad",
+        "echeance": "avant le BB1",
+        "dateEcheance": "2026-12-02",
         "fait": false,
         "urgent": true
       },
@@ -79,6 +79,12 @@
         "txt": "Rendre les devoirs corrigés papier restants (prévu séance du 23/11)",
         "echeance": "23/11",
         "dateEcheance": "2026-11-23",
+        "fait": true
+      },
+      {
+        "txt": "Finir l'EL3 Montesquieu en classe + rappels contraction/essai avant le bac blanc (séance du 30/11, inspectée IA-IPR)",
+        "echeance": "30/11",
+        "dateEcheance": "2026-11-30",
         "fait": false
       }
     ],
@@ -212,13 +218,13 @@
       "date": "2026-11-23",
       "type": "controle",
       "txt": "Contrôles de lecture Graffigny + cursive (Pronote : pour le 23/11)",
-      "etat": "à venir",
+      "etat": "réalisé",
       "id": "fr-jalon-controles-lecture"
     },
     {
-      "date": "2026-11-23",
+      "date": "2026-12-04",
       "type": "jalon",
-      "txt": "Lancement Rimbaud (S2) + rituel oral",
+      "txt": "Introduction S2 Rimbaud (Cahiers de Douai) + négation « phrases du jour » + passages à l'oral",
       "etat": "à venir",
       "id": "fr-jalon-lancement-rimbaud"
     },
@@ -271,6 +277,13 @@
       "type": "eaf",
       "txt": "EAF : écrits (mi-juin) puis oraux",
       "etat": "à venir"
+    },
+    {
+      "date": "2026-12-18",
+      "type": "controle",
+      "txt": "Contrôle de lecture : Cahiers de Douai (Rimbaud) + cursive (Apollinaire ou Ponge)",
+      "etat": "à venir",
+      "id": "fr-jalon-controle-rimbaud"
     }
   ],
   "vacances": [
@@ -902,11 +915,11 @@
       "date": "2026-11-20",
       "time": "10:00",
       "hours": 1,
-      "titre": "EL3 — Montesquieu, Lettres persanes : lancement",
-      "statut": "réalisé non publié",
+      "titre": "EL3 — Montesquieu, Lettres persanes (lettre 30) : lancement",
+      "statut": "publié",
       "theme": "",
       "cat": "",
-      "contenu": "",
+      "contenu": "Application de la méthodologie de l'explication linéaire (citation-procédé-interprétation) sur la lettre 30 des Lettres persanes.",
       "resume": "",
       "elements": [],
       "afaire": [],
@@ -930,49 +943,55 @@
       "date": "2026-11-23",
       "time": "11:00",
       "hours": 1,
-      "titre": "Contrôles de lecture (Graffigny / cursive Ourika-Americanah) + EL3 Montesquieu (lettre 30) + grammaire : la négation",
-      "statut": "à saisir",
+      "titre": "Contrôles de lecture : Lettres d'une Péruvienne + cursive (Ourika / Americanah)",
+      "statut": "publié",
       "theme": "",
       "cat": "",
       "contenu": "",
       "resume": "",
       "elements": [],
       "afaire": [],
-      "absents": 0
+      "absents": 5
     },
     {
       "date": "2026-11-23",
       "time": "15:00",
       "hours": 1,
-      "titre": "Contrôles de lecture (Graffigny / cursive Ourika-Americanah) + EL3 Montesquieu (lettre 30) + grammaire : la négation",
-      "statut": "à saisir",
+      "titre": "EL3 Montesquieu (lettre 30) + grammaire : premier repérage de la négation",
+      "statut": "publié",
       "theme": "",
       "cat": "",
-      "contenu": "",
+      "contenu": "Poursuite de l'EL3 (citation-procédé-interprétation) ; premier travail de repérage de l'expression de la négation (fiche v2).",
       "resume": "",
       "elements": [],
-      "afaire": [],
-      "absents": 0
+      "afaire": [
+        "07/12 : lire intégralement Les cahiers de Douai (Rimbaud) + une œuvre au choix (Alcools ou Le parti pris des choses)",
+        "18/12 : contrôle de lecture Rimbaud + cursive"
+      ],
+      "absents": 5
     },
     {
       "date": "2026-11-27",
       "time": "10:00",
       "hours": 1,
       "titre": "EL3 — Montesquieu (suite)",
-      "statut": "réalisé non publié",
+      "statut": "publié",
       "theme": "",
       "cat": "",
-      "contenu": "",
+      "contenu": "Mise au point sur les futurs passages à l'oral (entraînement EAF) ; restitution du DS (2 h) de contraction de texte ; poursuite de l'explication linéaire 3 (Montesquieu, lettre 30).",
       "resume": "",
       "elements": [],
-      "afaire": [],
-      "absents": 0
+      "afaire": [
+        "30/11 : texte de l'EL3 (fin en classe) + fiches méthodo contraction/essai avant le bac blanc",
+        "04/12 : fiche négation (phrases du jour) + Cahiers de Douai (intro S2) + textes EL1/EL2 (passages à l'oral)"
+      ],
+      "absents": 3
     },
     {
       "date": "2026-11-30",
       "time": "11:00",
       "hours": 1,
-      "titre": "",
+      "titre": "EL3 Montesquieu (fin) + rappels méthodo contraction/essai — séance inspectée IA-IPR",
       "statut": "à saisir",
       "theme": "",
       "cat": "",
