@@ -40,7 +40,7 @@
         "txt": "Préparer la séance inspectée IA-IPR (30/11) : grammaire, piste « la négation » + documents à présenter",
         "echeance": "30/11",
         "dateEcheance": "2026-11-30",
-        "fait": false
+        "fait": true
       },
       {
         "txt": "Bac blanc n°1 : contraction + essai (4 h)",
@@ -85,7 +85,7 @@
         "txt": "Finir l'EL3 Montesquieu en classe + rappels contraction/essai avant le bac blanc (séance du 30/11, inspectée IA-IPR)",
         "echeance": "30/11",
         "dateEcheance": "2026-11-30",
-        "fait": false
+        "fait": true
       }
     ],
     "moyen": [
@@ -232,7 +232,7 @@
       "date": "2026-11-30",
       "type": "inspection",
       "txt": "Inspection IA-IPR (11h-12h + entretien) — grammaire, la négation · cursive Rimbaud due",
-      "etat": "à venir",
+      "etat": "réalisé",
       "id": "fr-jalon-inspection-negation"
     },
     {

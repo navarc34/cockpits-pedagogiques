@@ -83,20 +83,20 @@
       },
       {
         "txt": "Récupérer les choix de portfolios sur le drive du lycée",
-        "echeance": "30/11",
-        "dateEcheance": "2026-11-30",
+        "echeance": "04/12",
+        "dateEcheance": "2026-12-04",
         "fait": false
       },
       {
         "txt": "Rendre les CR3 et CR4 en annonçant qu'ils sont comptés en bonus",
         "echeance": "30/11",
         "dateEcheance": "2026-11-30",
-        "fait": false
+        "fait": true
       },
       {
-        "txt": "Imprimer un nouveau Larentia et préparer la version prof (séance du 30/11)",
-        "echeance": "30/11",
-        "dateEcheance": "2026-11-30",
+        "txt": "Imprimer un nouveau Larentia et préparer la version prof (non bouclé le 30/11)",
+        "echeance": "04/12",
+        "dateEcheance": "2026-12-04",
         "fait": false
       }
     ],
