@@ -63,9 +63,9 @@
         "urgent": true
       },
       {
-        "txt": "URGENT — rédiger l'EL2 complète (lettre 34) et la mettre sur Pronote + Digipad",
-        "echeance": "avant le BB1",
-        "dateEcheance": "2026-12-02",
+        "txt": "URGENT — rédiger l'EL2 complète (lettre 34) et la mettre sur Pronote + Digipad (échéance du 02/12 dépassée, à reprendre avant la fin de la séquence Graffigny)",
+        "echeance": "avant le 18/12",
+        "dateEcheance": "2026-12-18",
         "fait": false,
         "urgent": true
       },
