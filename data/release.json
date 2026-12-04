@@ -9,9 +9,9 @@
     "changelog": "CHANGELOG.md"
   },
   "data": {
-    "revision": "2026-12-03.1",
+    "revision": "2026-12-04.1",
     "arrete": "2026-11-29",
-    "lastSuccessfulSync": "2026-12-03T07:30:00+01:00",
+    "lastSuccessfulSync": "2026-12-04T06:17:23.714+01:00",
     "collection": "automatisée",
     "sources": [
       "Pronote",

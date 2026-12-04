@@ -46,7 +46,7 @@
         "txt": "Bac blanc n°1 : contraction + essai (4 h)",
         "echeance": "03/12",
         "dateEcheance": "2026-12-03",
-        "fait": false
+        "fait": true
       },
       {
         "txt": "URGENT — fixer la date du contrôle de lecture de Rimbaud (avant les vacances de Noël)",
@@ -239,7 +239,7 @@
       "date": "2026-12-03",
       "type": "bac-blanc",
       "txt": "Bac blanc n°1 : contraction + essai (4 h)",
-      "etat": "à venir",
+      "etat": "réalisé",
       "id": "fr-jalon-bac-blanc-1"
     },
     {
