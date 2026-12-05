@@ -2,12 +2,12 @@
   "meta": {
     "annee": "2026-2027",
     "lycee": "Lycée",
-    "maj": "04/12/2026",
+    "maj": "05/12/2026",
     "sources": {
       "pronote": "Exports Pronote du 29/11/2026 (français, option latin, spé LLCA)",
       "budget": "Créneaux de cours comptés dans l'agenda Google (année scolaire 2026-27)",
       "progressions": "Progressions annuelles validées / cadres de travail (Drive + Knowledge)",
-      "agenda": "Agenda Google vérifié le 04/12 au matin (fenêtre 04/12-18/12 : créneaux des 3 cours confirmés (04/12, 07/12, 11/12, 14/12, 18/12), aucune annulation ; BB1 de français passé le 03/12 (8h-12h) ; le 11/12 13h-14h, visite de tutorat Inspé posée sur le créneau [Q2] de français (impact à confirmer) ; le 14/12 13h-14h, visite de tutorat Inspé « à confirmer » posée sur le créneau option latin ; dépôt Colibri lié au mouvement jusqu'au 05/12)"
+      "agenda": "Agenda Google vérifié le 05/12 au matin (fenêtre 05/12-19/12 : créneaux des 3 cours confirmés (07/12, 11/12, 14/12, 18/12), aucune annulation ; vacances de Noël du 19/12 au 04/01 ; le 11/12 13h-14h, visite de tutorat Inspé posée sur le créneau [Q2] de français (impact à confirmer) ; le 14/12 13h-14h, visite de tutorat Inspé « à confirmer » posée sur le créneau option latin)"
     },
     "arrete": "2026-11-29"
   },
@@ -24,10 +24,10 @@
         "unite": "h"
       },
       "progressionStatut": "établie",
-      "resume": "S1 en clôture : contrôles de lecture passés le 23/11, EL3 Montesquieu terminée le 30/11 (séance inspectée IA-IPR), DS contraction restitué le 27/11. BB1 passé le 03/12, contrôle Rimbaud le 18/12.",
+      "resume": "S2 Rimbaud lancée le 04/12 (négation + introduction Cahiers de Douai + passages à l'oral EL1/EL2). BB1 passé le 03/12 ; passage EL (EL2 ×1, EL3 ×2) prévu le 07/12 ; contrôle Rimbaud le 18/12.",
       "prochainJalon": {
-        "date": "2026-12-04",
-        "txt": "Introduction S2 Rimbaud (Cahiers de Douai) + négation « phrases du jour » + passages à l'oral (10h-11h et 13h-14h)"
+        "date": "2026-12-07",
+        "txt": "Poursuite S2 Rimbaud + grammaire + passages à l'oral (EL2 ×1, EL3 ×2) (lun. 11h-12h et 15h-16h)"
       },
       "dernierExportPronote": "2026-11-29"
     },
@@ -45,8 +45,8 @@
       "progressionStatut": "en chantier",
       "resume": "S2 « Imperium sine fine » : séance 2 « le nom d'Auguste » en cours (Ovide, Fastes I ; Suétone 7 ; BD Alix Senator). CR4 passé le 30/11, contrôle lecture Énéide le 04/12, CR5 le 11/12, contrôle séq. 2 le 18/12.",
       "prochainJalon": {
-        "date": "2026-12-04",
-        "txt": "Contrôle de lecture : Énéide I-IV (ven. 8h-9h)"
+        "date": "2026-12-07",
+        "txt": "Séq. 2 « Imperium sine fine » (suite) — CR5 le 11/12, contrôle séq. 2 le 18/12 (lun. 13h-14h)"
       },
       "dernierExportPronote": "2026-11-29"
     },
