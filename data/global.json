@@ -4,12 +4,12 @@
     "lycee": "Lycée",
     "maj": "06/12/2026",
     "sources": {
-      "pronote": "Exports Pronote du 29/11/2026 (français, option latin, spé LLCA)",
+      "pronote": "Exports Pronote du 06/12/2026 (français, option latin, spé LLCA)",
       "budget": "Créneaux de cours comptés dans l'agenda Google (année scolaire 2026-27)",
       "progressions": "Progressions annuelles validées / cadres de travail (Drive + Knowledge)",
       "agenda": "Agenda Google vérifié le 06/12 au matin (fenêtre 06/12-20/12 : créneaux des 3 cours confirmés (07/12, 11/12, 14/12, 18/12), aucune annulation ; vacances de Noël du 19/12 au 04/01 ; le 11/12 13h-14h, visite de tutorat Inspé posée sur le créneau [Q2] de français (impact à confirmer) ; le 14/12 13h-14h, visite de tutorat Inspé « à confirmer » posée sur le créneau option latin)"
     },
-    "arrete": "2026-11-29"
+    "arrete": "2026-12-06"
   },
   "courses": [
     {
@@ -19,17 +19,17 @@
       "href": "cours.html?id=fr",
       "budget": {
         "total": 99,
-        "consomme": 32,
-        "aVenir": 67,
+        "consomme": 35,
+        "aVenir": 64,
         "unite": "h"
       },
       "progressionStatut": "établie",
-      "resume": "S2 Rimbaud lancée le 04/12 (négation + introduction Cahiers de Douai + passages à l'oral EL1/EL2). BB1 passé le 03/12 ; passage EL (EL2 ×1, EL3 ×2) prévu le 07/12 ; contrôle Rimbaud le 18/12.",
+      "resume": "S2 Rimbaud lancée le 04/12 (diagnostic négation + rituel grammaire + passages à l'oral EL1/EL2). BB1 passé le 03/12 ; restitution des contrôles de lecture + passages à l'oral (EL2 ×1, EL3 ×2) le 07/12 ; contrôle Rimbaud + cursive le 18/12.",
       "prochainJalon": {
         "date": "2026-12-07",
-        "txt": "Poursuite S2 Rimbaud + grammaire + passages à l'oral (EL2 ×1, EL3 ×2) (lun. 11h-12h et 15h-16h)"
+        "txt": "Restitution des contrôles de lecture (15 min) + passages à l'oral (EL2 ×1, EL3 ×2) (lun. 11h-12h et 15h-16h)"
       },
-      "dernierExportPronote": "2026-11-29"
+      "dernierExportPronote": "2026-12-06"
     },
     {
       "id": "option",
@@ -38,17 +38,17 @@
       "href": "cours.html?id=option",
       "budget": {
         "total": 66,
-        "consomme": 21,
-        "aVenir": 45,
+        "consomme": 23,
+        "aVenir": 43,
         "unite": "h"
       },
       "progressionStatut": "en chantier",
-      "resume": "S2 « Imperium sine fine » : séance 2 « le nom d'Auguste » en cours (Ovide, Fastes I ; Suétone 7 ; BD Alix Senator). CR4 passé le 30/11, contrôle lecture Énéide le 04/12, CR5 le 11/12, contrôle séq. 2 le 18/12.",
+      "resume": "S2 « Imperium sine fine » : CR4 passé le 30/11, contrôle de lecture Énéide I-IV passé le 04/12 ; S3 lancée le 07/12 ; CR5 le 11/12, contrôle séq. 2 le 18/12.",
       "prochainJalon": {
         "date": "2026-12-07",
-        "txt": "Séq. 2 « Imperium sine fine » (suite) — CR5 le 11/12, contrôle séq. 2 le 18/12 (lun. 13h-14h)"
+        "txt": "Séq. 2 « Imperium sine fine » — début S3 (lun. 13h-14h) ; CR5 le 11/12, contrôle séq. 2 le 18/12"
       },
-      "dernierExportPronote": "2026-11-29"
+      "dernierExportPronote": "2026-12-06"
     },
     {
       "id": "spe",
@@ -57,17 +57,17 @@
       "href": "cours.html?id=spe",
       "budget": {
         "total": 134,
-        "consomme": 42,
-        "aVenir": 92,
+        "consomme": 46,
+        "aVenir": 88,
         "unite": "h"
       },
       "progressionStatut": "en chantier (cadre non figé)",
-      "resume": "Séquence Didon : contrôle de lecture Énéide I-IV passé le 27/11 ; séance 2 « Didon fondatrice » à poursuivre (30/11). DS séq. 1 le 07/12, CR5 le 11/12, contrôle séq. 2 le 14/12.",
+      "resume": "Séquence 2 Didon : séance 2 poursuivie (Via Latina 2.2, urbs/civitas, Vitruve/Timgad, pronoms is/ea/id). DS séq. 1 le 07/12 (55 min) ; CR5 le 14/12 ; contrôle séq. 2 le 18/12.",
       "prochainJalon": {
         "date": "2026-12-07",
-        "txt": "DS sur la séquence 1 — Le Prince Idéal, Auguste (lun. 16h-18h)"
+        "txt": "DS sur la séquence 1 — Le Prince Idéal, Auguste (55 min) (lun. 16h-18h)"
       },
-      "dernierExportPronote": "2026-11-29"
+      "dernierExportPronote": "2026-12-06"
     }
   ],
   "prioritesGlobales": {

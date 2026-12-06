@@ -6,15 +6,15 @@
     "creneaux": "lun. 13h-14h · ven. 8h-9h",
     "rythme": "2 h/semaine",
     "couleur": "#3d6b78",
-    "sourcePronote": "Export Pronote du 15/11/2026 (dossier ____EDT_EXPORTS_PRONOTE de l'option)",
+    "sourcePronote": "Export Pronote du 06/12/2026 (dossier ____EDT_EXPORTS_PRONOTE de l'option)",
     "sourceBudget": "Créneaux de l'agenda Google, année scolaire 2026-27",
     "noteMultiniveau": "Chaque séance doit idéalement toucher les programmes des deux niveaux (2nde ET terminale).",
-    "arrete": "2026-11-29"
+    "arrete": "2026-12-06"
   },
   "budget": {
     "total": 66,
-    "consomme": 21,
-    "aVenir": 45,
+    "consomme": 23,
+    "aVenir": 43,
     "unite": "h"
   },
   "priorites": {
@@ -47,7 +47,7 @@
         "txt": "URGENT — finaliser le sujet du contrôle de lecture Énéide I-IV (contrôle le 04/12, ven. 8h-9h)",
         "echeance": "04/12",
         "dateEcheance": "2026-12-04",
-        "fait": false,
+        "fait": true,
         "urgent": true
       },
       {
@@ -198,7 +198,7 @@
       "date": "2026-12-04",
       "type": "controle",
       "txt": "Contrôle de lecture : Énéide I-IV (décalé du 27/11 — Pronote : pour le 04/12)",
-      "etat": "à venir",
+      "etat": "réalisé",
       "id": "opt-jalon-controle-lecture-eneide"
     },
     {
@@ -852,28 +852,28 @@
       "time": "13:00",
       "hours": 1,
       "titre": "CR rituel #4 + grammaire (datif, parfait) + Suétone / BD + le grand pontife",
-      "statut": "à saisir",
+      "statut": "publié",
       "theme": "",
       "cat": "",
-      "contenu": "",
-      "resume": "",
+      "contenu": "CR rituel #4 (vocabulaire fiche 1 : de amicitia à regnum ; tableau cas/fonctions, déclinaisons 1re et 2e ; mythologie : 7 premiers dieux) ; Séq. 2 séance 2 « Imperium sine sine » : le nom d'Auguste — traduction guidée des bulles de la BD Alix Senator (manipulation du parfait).",
+      "resume": "CR4 + S2 : le nom d'Auguste (BD Alix Senator, manipulation du parfait).",
       "elements": [],
       "afaire": [],
-      "absents": 0
+      "absents": 1
     },
     {
       "date": "2026-12-04",
       "time": "08:00",
       "hours": 1,
-      "titre": "",
-      "statut": "à saisir",
+      "titre": "Contrôle de lecture sur les 4 premiers chants de l'Énéide (45 min)",
+      "statut": "publié",
       "theme": "",
-      "cat": "",
-      "contenu": "",
-      "resume": "",
+      "cat": "DS",
+      "contenu": "Contrôle de lecture sur l'Énéide, chants I-IV (45 min) ; révision possible avec les quizz et flashcards de la page web du cours d'option.",
+      "resume": "Contrôle de lecture Énéide I-IV.",
       "elements": [],
       "afaire": [],
-      "absents": 0
+      "absents": 1
     },
     {
       "date": "2026-12-07",

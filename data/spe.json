@@ -6,14 +6,14 @@
     "creneaux": "lun. 16h-18h · ven. 15h-17h",
     "rythme": "4 h/semaine",
     "couleur": "#5b7150",
-    "sourcePronote": "Export Pronote du 15/11/2026 (dossier ____EDT_EXPORTS_PRONOTE de la spécialité)",
+    "sourcePronote": "Export Pronote du 06/12/2026 (dossier ____EDT_EXPORTS_PRONOTE de la spécialité)",
     "sourceBudget": "Créneaux de l'agenda Google, année scolaire 2026-27 (2 h par créneau)",
-    "arrete": "2026-11-29"
+    "arrete": "2026-12-06"
   },
   "budget": {
     "total": 134,
-    "consomme": 42,
-    "aVenir": 92,
+    "consomme": 46,
+    "aVenir": 88,
     "unite": "h"
   },
   "priorites": {
@@ -50,10 +50,10 @@
       },
       {
         "txt": "Rédiger la trace écrite Séq. 1 « prince idéal / Auguste » + préciser les attendus pour le DS (gabarit du 30/11)",
-        "echeance": "04/12",
+        "echeance": "avant le DS du 07/12",
         "fait": false,
         "urgent": true,
-        "dateEcheance": "2026-12-04"
+        "dateEcheance": "2026-12-07"
       },
       {
         "txt": "Faire un point portfolio (attendu par les élèves)",
@@ -66,25 +66,25 @@
         "txt": "URGENT — élaborer le sujet du DS séquence 1 (avec essai) — DS le 07/12",
         "echeance": "07/12",
         "dateEcheance": "2026-12-04",
-        "fait": false,
+        "fait": true,
         "urgent": true
       },
       {
         "txt": "Prévoir une courte explication sur Janus (demande d'une élève)",
-        "echeance": "04/12",
-        "dateEcheance": "2026-12-04",
+        "echeance": "07/12",
+        "dateEcheance": "2026-12-07",
         "fait": false
       },
       {
         "txt": "Point de méthodo sur l'essai (attendus du DS) — prévu vendredi 04/12",
-        "echeance": "04/12",
-        "dateEcheance": "2026-12-04",
+        "echeance": "avant le DS du 07/12",
+        "dateEcheance": "2026-12-07",
         "fait": false
       },
       {
         "txt": "Récupérer les choix de portfolios sur le drive du lycée",
-        "echeance": "04/12",
-        "dateEcheance": "2026-12-04",
+        "echeance": "07/12",
+        "dateEcheance": "2026-12-07",
         "fait": false
       },
       {
@@ -97,6 +97,12 @@
         "txt": "Imprimer un nouveau Larentia et préparer la version prof (non bouclé le 30/11)",
         "echeance": "04/12",
         "dateEcheance": "2026-12-04",
+        "fait": true
+      },
+      {
+        "txt": "Réviser le parfait actif de l'indicatif avec les élèves avant le CR5 (déroulé H44-45 du 06/12)",
+        "echeance": "14/12",
+        "dateEcheance": "2026-12-14",
         "fait": false
       }
     ],
@@ -254,14 +260,14 @@
       "etat": "à venir"
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "type": "controle",
-      "txt": "Contrôle rituel #5 : verbes 1re-2e conj. + conjonctions, parfait actif, mythologie (14 dieux)",
+      "txt": "Contrôle rituel #5 (réviser le parfait — déroulé du 06/12) : verbes 1re-2e conj. + conjonctions, parfait actif, mythologie (14 dieux)",
       "etat": "à venir",
       "id": "spe-jalon-cr5"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-18",
       "type": "controle",
       "txt": "Contrôle (50 min) sur la séquence 2 — Didon, reine de Carthage",
       "etat": "à venir",
@@ -906,11 +912,11 @@
       "time": "16:00",
       "hours": 2,
       "titre": "Grammaire + séq. 2 séance 2 : portfolios, trace écrite séq. 1, CR3-4 rendus en bonus",
-      "statut": "à saisir",
+      "statut": "publié",
       "theme": "",
       "cat": "",
-      "contenu": "",
-      "resume": "",
+      "contenu": "Oralisation et traduction Via Latina chap. 2.2 ; séq. 2 séance 2 « Didon fondatrice : de l'exil à la cité » : mots-concepts urbs et civitas (Énéide I, 423-438), comparaison épique de la ruche, comparaison Carthage antique/actuelle (2 vidéos courtes), ironie de Virgile (Énée admirant la future ennemie de Rome).",
+      "resume": "Didon fondatrice (suite) : urbs/civitas, ruche, vidéos Carthage, ironie de Virgile.",
       "elements": [],
       "afaire": [],
       "absents": 0
@@ -920,11 +926,11 @@
       "time": "15:00",
       "hours": 2,
       "titre": "",
-      "statut": "à saisir",
+      "statut": "publié",
       "theme": "",
       "cat": "",
-      "contenu": "",
-      "resume": "",
+      "contenu": "Oralisation et traduction Via Latina 2.2 (automatismes de traduction) ; rappels grammaticaux sur les pronoms is, ea, id (usages et déclinaisons) ; étude comparative Vitruve (De architectura I, 7) et Virgile : organisation d'une ville, invariants architecturaux des villes romaines, exemple de Timgad ; visionnage d'un documentaire sur Timgad.",
+      "resume": "Didon fondatrice (suite) : pronoms is/ea/id + Vitruve/Timgad.",
       "elements": [],
       "afaire": [],
       "absents": 0

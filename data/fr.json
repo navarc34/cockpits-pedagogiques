@@ -6,14 +6,14 @@
     "creneaux": "lun. 11h-12h · ven. 10h-11h · 3e heure en alternance Q1/Q2 (lun. 15h-16h ou ven. 13h-14h)",
     "rythme": "3 h/semaine",
     "couleur": "#c2603f",
-    "sourcePronote": "Export Pronote du 12/11/2026 (dossier ____EDT_EXPORTS_PRONOTE du cours)",
+    "sourcePronote": "Export Pronote du 06/12/2026 (dossier ____EDT_EXPORTS_PRONOTE du cours)",
     "sourceBudget": "Créneaux de l'agenda Google, année scolaire 2026-27",
-    "arrete": "2026-11-29"
+    "arrete": "2026-12-06"
   },
   "budget": {
     "total": 99,
-    "consomme": 32,
-    "aVenir": 67,
+    "consomme": 35,
+    "aVenir": 64,
     "unite": "h"
   },
   "priorites": {
@@ -90,6 +90,12 @@
       {
         "txt": "Faire remplir par les élèves le questionnaire Inspé (métacognition) sur Graffigny (todo H32-33 du 04/12)",
         "echeance": "à planifier",
+        "fait": false
+      },
+      {
+        "txt": "Restitution des contrôles de lecture du 23/11 (15 min, déroulé PROF) : bilan, correction des confusions, trace à noter",
+        "echeance": "07/12",
+        "dateEcheance": "2026-12-07",
         "fait": false
       }
     ],
@@ -997,42 +1003,47 @@
       "time": "11:00",
       "hours": 1,
       "titre": "EL3 Montesquieu (fin) + rappels méthodo contraction/essai — séance inspectée IA-IPR",
-      "statut": "à saisir",
+      "statut": "publié",
       "theme": "",
       "cat": "",
-      "contenu": "",
-      "resume": "",
+      "contenu": "EL3 Montesquieu (fin) : renforcement des automatismes méthodologiques de l'explication linéaire pour l'oral de l'EAF (citer précisément, identifier un procédé, interpréter) ; préparation du bac blanc du 3/12 (4 h, contraction + essai) : conseils de révision, corrigés et documents distribués (contraction commentée, correction essai, erreurs à éviter, lexique, points de vigilance).",
+      "resume": "Séance inspectée IA-IPR : fin de l'EL3 + rappels méthodo contraction/essai avant le bac blanc du 3/12.",
       "elements": [],
-      "afaire": [],
-      "absents": 0
+      "afaire": [
+        "Relire les méthodologies (contraction, essai), les DS corrigés, les corrigés Testard et Azéma, le groupement de textes, les Lettres d'une Péruvienne, le lexique et la fiche « points de vigilance » avant le BB1 du 3/12"
+      ],
+      "absents": 1
     },
     {
       "date": "2026-12-04",
       "time": "10:00",
       "hours": 1,
       "titre": "Grammaire (négation) + introduction S2 Rimbaud (Cahiers de Douai)",
-      "statut": "à saisir",
+      "statut": "publié",
       "theme": "",
       "cat": "",
-      "contenu": "",
-      "resume": "Autonomie négation + reprise ; questionnaire diagnostic de grammaire ; introduction Rimbaud (plan H32-33).",
+      "contenu": "Grammaire : questionnaire diagnostique non noté (notions fondamentales, phrase complexe, expression écrite) ; rituel de grammaire sur l'expression de la négation à partir de quatre phrases des EL 1-3 (Graffigny, Montesquieu) ; mise en commun et rappels de cours.",
+      "resume": "Diagnostic grammaire + rituel « phrases du jour » sur la négation.",
       "elements": [],
-      "afaire": [],
-      "absents": 0
+      "afaire": [
+        "11/12 : relire et assimiler la fiche sur l'expression de la négation (types de négation, justifications)",
+        "11/12 : réviser et amener les textes des EL2 et EL3 pour les passages à l'oral des camarades"
+      ],
+      "absents": 4
     },
     {
       "date": "2026-12-04",
       "time": "13:00",
       "hours": 1,
       "titre": "Passages à l'oral (EL1/EL2) + questionnaire Inspé métacognition",
-      "statut": "à saisir",
+      "statut": "publié",
       "theme": "",
       "cat": "",
-      "contenu": "",
-      "resume": "3 passages en explication linéaire avec reprises individuelles + questionnaire Inspé (plan H32-33).",
+      "contenu": "Préparation à l'oral des EAF : entraînement à l'explication linéaire — passage à l'oral de trois élèves sur les textes des EL1 et EL2 (Graffigny, lettres I et XXXIV) ; travail des auditeurs sur fiche d'écoute (suivre avec le texte, noter les analyses, vérifier les étapes méthodologiques, repérer un point réussi et un point à améliorer).",
+      "resume": "3 passages à l'oral (EL1/EL2) avec fiche d'écoute pour les auditeurs.",
       "elements": [],
       "afaire": [],
-      "absents": 0
+      "absents": 4
     },
     {
       "date": "2026-12-07",
@@ -1486,6 +1497,28 @@
       "idees": [
         "Séance de révision du 30/11 avant le BB : s'entraîner à mobiliser des exemples pour le sujet de l'essai via une revue app-isée des groupements de textes vus (à quel texte faire penser telle idée ?)",
         "Contrôle de lecture : privilégier des questions courtes plus une question de réflexion ouverte sur l'œuvre et le parcours (elle évalue mieux si le livre a réellement été lu)"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "contexte": "Bilan PROF des contrôles de lecture du 23/11 (Graffigny + Ourika/Americanah), préparation de la restitution du 07/12",
+      "marche": [
+        "Résultats globalement satisfaisants : moyenne 14,52/20, médiane 15, 22 élèves sur 26 ont la moyenne",
+        "Les œuvres sont majoritairement connues (personnages, quipos, épisode du miroir, relation Ourika/Charles)",
+        "Véritables interprétations personnelles dans plusieurs copies (couvent comme « carapace de protection », Déterville pas un « pansement », refus du mariage nuancé)",
+        "La fonction sociale de l'éducation des femmes (lettre XXXIV) est comprise au-delà de la restitution du cours"
+      ],
+      "aAmeliorer": [
+        "Répondre à toute la question : identifier tous les attendus des questions à plusieurs dimensions (couvent, « composer l'extérieur »)",
+        "Se repérer dans la construction d'un récit : confusions trésor de Cuzco/maison de campagne, début du récit vs histoire racontée (Ourika), cadre d'ouverture et dénouement (Americanah)",
+        "Gestion du temps : réponses factuelles trop longues, questions de réflexion incomplètes ou non traitées",
+        "Langue fragile dans une partie de la classe : conjugaison, infinitif/participe passé, accords, homophones, ponctuation"
+      ],
+      "idees": [
+        "Intégrer les priorités de remédiation linguistique (verbe + sujet, infinitif/participe, phrases complètes) aux rituels grammaticaux",
+        "Pour les prochains contrôles : formuler clairement les attendus, maintenir des questions ouvertes, rappeler la gestion du temps, harmoniser la notation (référentiel capitalisé)",
+        "Vérifier que les questions exigent une mobilisation personnelle et non une restitution mémorisée (retour sur les apps de révision)",
+        "Transformer la réaction de lecture en propos argumenté : un épisode identifiable + ce qu'il fait comprendre + une réaction justifiée (préparation directe à l'entretien EAF)"
       ]
     }
   ]

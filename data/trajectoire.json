@@ -2,7 +2,7 @@
   "version": 1,
   "meta": {
     "cours": "fr",
-    "arrete": "2026-11-29",
+    "arrete": "2026-12-06",
     "statut": "brouillon",
     "validation": "non validée",
     "provenance": "Répartition indicative des heures encore disponibles ; à confirmer à partir des documents pédagogiques et des décisions de l’enseignant.",
@@ -14,7 +14,7 @@
   "reference": {
     "id": "reference",
     "titre": "Trajectoire de travail à valider",
-    "budgetHeures": 67,
+    "budgetHeures": 64,
     "blocs": [
       {
         "id": "graffigny",
@@ -30,7 +30,7 @@
         "id": "rimbaud",
         "titre": "Rimbaud",
         "type": "sequence",
-        "heures": 10,
+        "heures": 7,
         "debut": "2026-11-23",
         "fin": "2026-12-18",
         "source": "progression.sequences[S2]",

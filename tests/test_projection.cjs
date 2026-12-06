@@ -10,7 +10,7 @@ const p=engine.projection(m,calendar,cal.fr,fr.vacances,"2026-11-14");
 assert.equal(p.budget,m.reference.budgetHeures);assert.equal(p.fenetres.length,6);
 assert.equal(p.reserve,m.reference.blocs.find(x=>x.type==="reserve").heures);assert(p.capaciteTheorique>0);
 assert(p.fenetres.find(x=>x.id==="rimbaud").capaciteTheorique>0);
-assert.equal(p.fenetres.find(x=>x.id==="rimbaud").heures,10);
+assert.equal(p.fenetres.find(x=>x.id==="rimbaud").heures,m.reference.blocs.find(x=>x.id==="rimbaud").heures);
 const modified=structuredClone(m);modified.reference.blocs[0].heures++;
 assert.throws(()=>engine.validatePlan(modified,{...fr.budget,arrete:fr.meta.arrete}));
 console.log("Projection : solde, scénarios, immutabilité et capacité OK");
