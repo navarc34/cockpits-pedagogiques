@@ -9,10 +9,10 @@
     "changelog": "CHANGELOG.md"
   },
   "data": {
-    "revision": "2026-12-06.2",
+    "revision": "2026-12-07.1",
     "arrete": "2026-12-06",
-    "lastSuccessfulSync": "2026-12-06T17:15:00+01:00",
-    "collection": "à la demande",
+    "lastSuccessfulSync": "2026-12-07T07:15:00+01:00",
+    "collection": "automatisée",
     "sources": [
       "Pronote",
       "Bilans de séances",
