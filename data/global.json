@@ -2,12 +2,12 @@
   "meta": {
     "annee": "2026-2027",
     "lycee": "Lycée",
-    "maj": "07/12/2026",
+    "maj": "08/12/2026",
     "sources": {
       "pronote": "Exports Pronote du 06/12/2026 (français, option latin, spé LLCA)",
       "budget": "Créneaux de cours comptés dans l'agenda Google (année scolaire 2026-27)",
       "progressions": "Progressions annuelles validées / cadres de travail (Drive + Knowledge)",
-      "agenda": "Agenda Google vérifié le 07/12 au matin (fenêtre 07/12-21/12 : créneaux des 3 cours confirmés (07/12, 11/12, 14/12, 18/12), aucune annulation ; vacances de Noël du 19/12 au 04/01 ; le 11/12 13h-14h, visite de tutorat Inspé posée sur le créneau [Q2] de français (impact à confirmer) ; le 14/12 13h-14h, visite de tutorat Inspé « à confirmer » posée sur le créneau option latin)"
+      "agenda": "Agenda Google vérifié le 08/12 au matin (fenêtre 08/12-22/12 : créneaux des 3 cours confirmés (11/12, 14/12, 18/12), aucune annulation ; vacances de Noël du 19/12 au 04/01 ; réunion parents-professeurs le 14/12 de 18h à 20h ; le 11/12 13h-14h, visite de tutorat Inspé posée sur le créneau [Q2] de français (impact à confirmer) ; le 14/12 13h-14h, visite de tutorat Inspé « à confirmer » posée sur le créneau option latin)"
     },
     "arrete": "2026-12-06"
   },
@@ -26,8 +26,8 @@
       "progressionStatut": "établie",
       "resume": "S2 Rimbaud lancée le 04/12 (diagnostic négation + rituel grammaire + passages à l'oral EL1/EL2). BB1 passé le 03/12 ; restitution des contrôles de lecture + passages à l'oral (EL2 ×1, EL3 ×2) le 07/12 ; contrôle Rimbaud + cursive le 18/12.",
       "prochainJalon": {
-        "date": "2026-12-07",
-        "txt": "Restitution des contrôles de lecture (15 min) + passages à l'oral (EL2 ×1, EL3 ×2) (lun. 11h-12h et 15h-16h)"
+        "date": "2026-12-18",
+        "txt": "Contrôle de lecture : Cahiers de Douai (Rimbaud) + cursive (Apollinaire ou Ponge) (ven. 18/12)"
       },
       "dernierExportPronote": "2026-12-06"
     },
@@ -45,8 +45,8 @@
       "progressionStatut": "en chantier",
       "resume": "S2 « Imperium sine fine » : CR4 passé le 30/11, contrôle de lecture Énéide I-IV passé le 04/12 ; S3 lancée le 07/12 ; CR5 le 11/12, contrôle séq. 2 le 18/12.",
       "prochainJalon": {
-        "date": "2026-12-07",
-        "txt": "Séq. 2 « Imperium sine fine » — début S3 (lun. 13h-14h) ; CR5 le 11/12, contrôle séq. 2 le 18/12"
+        "date": "2026-12-11",
+        "txt": "Contrôle rituel #5 (ven. 11/12) : verbes 1re-2e conj. + conjonctions, parfait actif, mythologie (14 dieux) ; contrôle séq. 2 le 18/12"
       },
       "dernierExportPronote": "2026-12-06"
     },
@@ -64,8 +64,8 @@
       "progressionStatut": "en chantier (cadre non figé)",
       "resume": "Séquence 2 Didon : séance 2 poursuivie (Via Latina 2.2, urbs/civitas, Vitruve/Timgad, pronoms is/ea/id). DS séq. 1 le 07/12 (55 min) ; CR5 le 14/12 ; contrôle séq. 2 le 18/12.",
       "prochainJalon": {
-        "date": "2026-12-07",
-        "txt": "DS sur la séquence 1 — Le Prince Idéal, Auguste (55 min) (lun. 16h-18h)"
+        "date": "2026-12-14",
+        "txt": "Contrôle rituel #5 (lun. 14/12) : verbes 1re-2e conj. + conjonctions, parfait actif (à réviser), mythologie (14 dieux) ; contrôle séq. 2 Didon le 18/12"
       },
       "dernierExportPronote": "2026-12-06"
     }
@@ -278,10 +278,10 @@
       "txt": "EAF : écrits (mi-juin) puis oraux"
     },
     {
-      "date": null,
+      "date": "2026-12-14",
       "fin": null,
-      "type": "a-confirmer",
-      "txt": "Réunions parents-professeurs : dates pas encore dans l'agenda (à confirmer / à ajouter)"
+      "type": "conseil",
+      "txt": "Réunion parents-professeurs (18h-20h)"
     }
   ]
 }
