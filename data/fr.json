@@ -97,6 +97,29 @@
         "echeance": "07/12",
         "dateEcheance": "2026-12-07",
         "fait": false
+      },
+      {
+        "txt": "Imprimer les écoutes attentives des EL (×33) pour la séance du 11/12",
+        "echeance": "11/12",
+        "dateEcheance": "2026-12-11",
+        "fait": false
+      },
+      {
+        "txt": "Rendre le diagnostic de grammaire (négation) + le corrigé",
+        "echeance": "14/12",
+        "dateEcheance": "2026-12-14",
+        "fait": false
+      },
+      {
+        "txt": "Préparer un parcours de lecture Chrétien de Troyes pour les vacances (S3)",
+        "echeance": "18/12",
+        "dateEcheance": "2026-12-18",
+        "fait": false
+      },
+      {
+        "txt": "Rendu du BB1 : joindre à chaque copie la fiche « points de vigilance » complétée (erreurs à ne plus commettre)",
+        "echeance": "au rendu des copies du BB1",
+        "fait": false
       }
     ],
     "moyen": [
@@ -160,6 +183,10 @@
       {
         "txt": "Revue app-isée des groupements de textes pour mobiliser des exemples pour l'essai (séance de révision du 30/11 avant le BB1)",
         "echeance": "30/11 (idée du bilan du 20/11)"
+      },
+      {
+        "txt": "Prévoir un questionnaire de lecture sensiblement plus long pour Rimbaud que pour les autres œuvres au programme (Apollinaire, Ponge, Baudelaire)",
+        "echeance": "T2 (todo H36 du 11/12)"
       }
     ],
     "long": [
