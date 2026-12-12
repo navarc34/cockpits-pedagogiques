@@ -2,12 +2,12 @@
   "meta": {
     "annee": "2026-2027",
     "lycee": "Lycée",
-    "maj": "11/12/2026",
+    "maj": "12/12/2026",
     "sources": {
       "pronote": "Exports Pronote du 06/12/2026 (français, option latin, spé LLCA)",
       "budget": "Créneaux de cours comptés dans l'agenda Google (année scolaire 2026-27)",
       "progressions": "Progressions annuelles validées / cadres de travail (Drive + Knowledge)",
-      "agenda": "Agenda Google vérifié le 11/12 au matin (fenêtre 11/12-25/12 : créneaux des 3 cours confirmés (11/12, 14/12, 18/12), aucune annulation ; vacances de Noël du 19/12 au 04/01 ; réunion parents-professeurs le 14/12 de 18h à 20h ; visite de tutorat Inspé le 11/12 13h-14h posée sur le créneau [Q2] de français ; visite de tutorat Inspé « à confirmer » le 14/12 13h-14h posée sur le créneau option latin ; partage d'une leçon de grammaire avec un collègue le 12/12 (9h30-10h30) ; formations Inspé et Lyon 3 le 16/12)"
+      "agenda": "Agenda Google vérifié le 12/12 au matin (fenêtre 12/12-26/12 : créneaux des 3 cours confirmés (14/12, 18/12), aucune annulation ; vacances de Noël du 19/12 au 04/01 ; réunion parents-professeurs le 14/12 de 18h à 20h ; visite de tutorat Inspé « à confirmer » le 14/12 13h-14h posée sur le créneau option latin ; formations Inspé et Lyon 3 le 16/12)"
     },
     "arrete": "2026-12-06"
   },
@@ -45,8 +45,8 @@
       "progressionStatut": "en chantier",
       "resume": "S2 « Imperium sine fine » : CR4 passé le 30/11, contrôle de lecture Énéide I-IV passé le 04/12 ; S3 lancée le 07/12 ; CR5 le 11/12, contrôle séq. 2 le 18/12.",
       "prochainJalon": {
-        "date": "2026-12-11",
-        "txt": "Contrôle rituel #5 (ven. 11/12) : verbes 1re-2e conj. + conjonctions, parfait actif, mythologie (14 dieux) ; contrôle séq. 2 le 18/12"
+        "date": "2026-12-18",
+        "txt": "Contrôle de 30-40 min sur la séquence 2 « Imperium sine fine » (ven. 18/12) ; déroulé du CR5 du 11/12 à confirmer à la saisie Pronote"
       },
       "dernierExportPronote": "2026-12-06"
     },
