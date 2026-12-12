@@ -49,11 +49,10 @@
         "urgent": true
       },
       {
-        "txt": "Rédiger la trace écrite Séq. 1 « prince idéal / Auguste » + préciser les attendus pour le DS (gabarit du 30/11)",
-        "echeance": "avant le DS du 07/12",
+        "txt": "Rédiger la trace écrite Séq. 1 « prince idéal / Auguste »",
+        "echeance": "T2",
         "fait": false,
-        "urgent": true,
-        "dateEcheance": "2026-12-07"
+        "urgent": true
       },
       {
         "txt": "Faire un point portfolio (attendu par les élèves)",
@@ -70,24 +69,6 @@
         "urgent": true
       },
       {
-        "txt": "Prévoir une courte explication sur Janus (demande d'une élève)",
-        "echeance": "07/12",
-        "dateEcheance": "2026-12-07",
-        "fait": false
-      },
-      {
-        "txt": "Point de méthodo sur l'essai (attendus du DS) — prévu vendredi 04/12",
-        "echeance": "avant le DS du 07/12",
-        "dateEcheance": "2026-12-07",
-        "fait": false
-      },
-      {
-        "txt": "Récupérer les choix de portfolios sur le drive du lycée",
-        "echeance": "07/12",
-        "dateEcheance": "2026-12-07",
-        "fait": false
-      },
-      {
         "txt": "Rendre les CR3 et CR4 en annonçant qu'ils sont comptés en bonus",
         "echeance": "30/11",
         "dateEcheance": "2026-11-30",
@@ -101,6 +82,36 @@
       },
       {
         "txt": "Réviser le parfait actif de l'indicatif avec les élèves avant le CR5 (déroulé H44-45 du 06/12)",
+        "echeance": "14/12",
+        "dateEcheance": "2026-12-14",
+        "fait": false
+      },
+      {
+        "txt": "Corriger les DS de la séquence 1 et rendre les copies",
+        "echeance": "14/12",
+        "dateEcheance": "2026-12-14",
+        "fait": false
+      },
+      {
+        "txt": "Faire le CR5 (parfait actif de l'indicatif)",
+        "echeance": "14/12",
+        "dateEcheance": "2026-12-14",
+        "fait": false
+      },
+      {
+        "txt": "Point Timgad : distribution de la trace écrite élève + lien avec la séquence 2",
+        "echeance": "14/12",
+        "dateEcheance": "2026-12-14",
+        "fait": false
+      },
+      {
+        "txt": "Commencer Justin (séquence 2, séance 3 : lecture et traduction)",
+        "echeance": "14/12",
+        "dateEcheance": "2026-12-14",
+        "fait": false
+      },
+      {
+        "txt": "Faire un point portfolio (et récupérer les choix sur le drive du lycée)",
         "echeance": "14/12",
         "dateEcheance": "2026-12-14",
         "fait": false
@@ -151,6 +162,18 @@
       {
         "txt": "Chercher un texte contemporain pour clôturer la séquence 2",
         "echeance": "séq. 2 (gabarit du 30/11)"
+      },
+      {
+        "txt": "Courte explication sur Janus (demande d'une élève)",
+        "echeance": "T2 (idée du bilan du 16/11)"
+      },
+      {
+        "txt": "Prévoir une séance au CDI pour une recherche documentaire",
+        "echeance": "T2 (todo spé du 12/12)"
+      },
+      {
+        "txt": "Finir la séquence 2 Didon (Timgad, futur, Justin)",
+        "echeance": "T2"
       }
     ],
     "long": [

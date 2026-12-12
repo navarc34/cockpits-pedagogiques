@@ -96,7 +96,7 @@
         "txt": "Restitution des contrôles de lecture du 23/11 (15 min, déroulé PROF) : bilan, correction des confusions, trace à noter",
         "echeance": "07/12",
         "dateEcheance": "2026-12-07",
-        "fait": false
+        "fait": true
       },
       {
         "txt": "Vérifier que les fiches « écoute attentive » des EL (fiche auditeur v2 finalisée le 11/12) ont bien été imprimées et distribuées — à confirmer à la séance du 14/12",
@@ -119,6 +119,12 @@
       {
         "txt": "Rendu du BB1 : joindre à chaque copie la fiche « points de vigilance » complétée (erreurs à ne plus commettre)",
         "echeance": "au rendu des copies du BB1",
+        "fait": false
+      },
+      {
+        "txt": "EL4 : commencer l'explication linéaire des Cahiers de Douai par « Sensation » (conseil du déroulé PROF du 12/12)",
+        "echeance": "18/12",
+        "dateEcheance": "2026-12-18",
         "fait": false
       }
     ],
