@@ -6,7 +6,7 @@
     "creneaux": "lun. 13h-14h · ven. 8h-9h",
     "rythme": "2 h/semaine",
     "couleur": "#3d6b78",
-    "sourcePronote": "Export Pronote du 06/12/2026 (dossier ____EDT_EXPORTS_PRONOTE de l'option)",
+    "sourcePronote": "Export Pronote du 13/12/2026 (dossier ____EDT_EXPORTS_PRONOTE de l'option)",
     "sourceBudget": "Créneaux de l'agenda Google, année scolaire 2026-27",
     "noteMultiniveau": "Chaque séance doit idéalement toucher les programmes des deux niveaux (2nde ET terminale).",
     "arrete": "2026-12-06"
@@ -32,15 +32,14 @@
         "fait": true
       },
       {
-        "txt": "Ecce Larentia chap. 2 : poursuivre l'oralisation et les exercices — donner la traduction de Suétone à noter (non couvert le 30/11)",
-        "echeance": "07/12",
-        "dateEcheance": "2026-12-07",
+        "txt": "Ecce Larentia chap. 2 : donner la traduction de Suétone à noter (non couvert à ce jour — échéance du 07/12 dépassée)",
+        "echeance": "18/12",
+        "dateEcheance": "2026-12-18",
         "fait": false
       },
       {
-        "txt": "Rendre les copies du CR3 (retard accumulé)",
-        "echeance": "04/12",
-        "dateEcheance": "2026-12-04",
+        "txt": "Rendre les copies du CR3 (retard accumulé — échéance du 04/12 dépassée)",
+        "echeance": "au plus vite",
         "fait": false
       },
       {
@@ -58,9 +57,8 @@
         "urgent": true
       },
       {
-        "txt": "URGENT — préparer des sujets de portfolios",
-        "echeance": "07/12",
-        "dateEcheance": "2026-12-07",
+        "txt": "URGENT — préparer des sujets de portfolios (échéance du 07/12 dépassée)",
+        "echeance": "à fixer",
         "fait": false,
         "urgent": true
       },
@@ -212,7 +210,7 @@
       "date": "2026-12-11",
       "type": "controle",
       "txt": "Contrôle rituel #5 : verbes 1re-2e conj. + conjonctions, parfait actif, mythologie (14 dieux)",
-      "etat": "à venir",
+      "etat": "réalisé",
       "id": "opt-jalon-cr5"
     },
     {
@@ -879,27 +877,43 @@
       "date": "2026-12-07",
       "time": "13:00",
       "hours": 1,
-      "titre": "",
-      "statut": "à saisir",
+      "titre": "Séquence 2 : fin de la séance 2 et introduction à la séance 3 — « Une main de fer sous un gant de velours »",
+      "statut": "publié",
       "theme": "",
       "cat": "",
-      "contenu": "",
-      "resume": "",
-      "elements": [],
+      "contenu": "Fin de la séance 2 et introduction à la séance 3 : comprendre sur quoi repose le pouvoir d'Auguste ; comparer les témoignages d'Auguste, de Tacite et de Florus ; lire, traduire et déchiffrer des textes latins ; réviser le parfait de l'indicatif. Problématique : comment Auguste exerce-t-il un pouvoir de fait monarchique tout en sauvegardant soigneusement les formes de la République ?",
+      "resume": "Séq. 2 : fin séance 2, intro séance 3 (pouvoir d'Auguste, Auguste/Tacite/Florus, parfait).",
+      "elements": [
+        "[2de] L’homme et le divin",
+        "[2de] Méditerranée : voyager, explorer, découvrir",
+        "[Tle] Méditerranée : présence des mondes antiques",
+        "Comparer textes, traductions, images, objets ou représentations",
+        "Connaître les grands repères de l’histoire grecque et romaine",
+        "Étudier étymologie, familles de mots et mots-concepts",
+        "Situer textes, auteurs, événements et espaces dans leurs contextes"
+      ],
       "afaire": [],
-      "absents": 0
+      "absents": 1
     },
     {
       "date": "2026-12-11",
       "time": "08:00",
       "hours": 1,
-      "titre": "",
-      "statut": "à saisir",
+      "titre": "Contrôle rituel #5 + correction du contrôle de lecture + traduction guidée (Ecce Larentia 2.2)",
+      "statut": "publié",
       "theme": "",
       "cat": "",
-      "contenu": "",
-      "resume": "",
-      "elements": [],
+      "contenu": "Grammaire : contrôle rituel #5 — vocabulaire fiche 1 (verbes 1re-2e conj. de colloco à uideo) + conjonctions de coordination (ac, atque, sed) ; conjugaison du parfait actif de l'indicatif ; tableau des cas/fonctions ; 1re et 2e déclinaisons. Mythologie : noms grecs et latins, domaines et attributs des 14 dieux de la fiche 1. Correction du contrôle de lecture sur l'Énéide (chants 1-4). Traduction guidée de Ecce Larentia 2.2.",
+      "resume": "CR5 (voc/grammaire/mythologie) + correction contrôle Énéide I-IV + traduction guidée Larentia 2.2.",
+      "elements": [
+        "[2de] Méditerranée : voyager, explorer, découvrir",
+        "[Tle] Méditerranée : présence des mondes antiques",
+        "Acquérir et mobiliser un lexique fréquentiel",
+        "Connaître œuvres, genres, mythes, figures et éléments majeurs de civilisation",
+        "Étudier étymologie, familles de mots et mots-concepts",
+        "Identifier et analyser formes, fonctions et structures syntaxiques",
+        "Interpréter un texte en mobilisant langue, contexte et culture"
+      ],
       "afaire": [],
       "absents": 0
     }

@@ -2,12 +2,12 @@
   "meta": {
     "annee": "2026-2027",
     "lycee": "Lycée",
-    "maj": "12/12/2026",
+    "maj": "14/12/2026",
     "sources": {
-      "pronote": "Exports Pronote du 06/12/2026 (français, option latin, spé LLCA)",
+      "pronote": "Exports Pronote du 06/12/2026 (français, spé LLCA) et du 13/12/2026 (option latin)",
       "budget": "Créneaux de cours comptés dans l'agenda Google (année scolaire 2026-27)",
       "progressions": "Progressions annuelles validées / cadres de travail (Drive + Knowledge)",
-      "agenda": "Agenda Google vérifié le 12/12 au matin (fenêtre 12/12-26/12 : créneaux des 3 cours confirmés (14/12, 18/12), aucune annulation ; vacances de Noël du 19/12 au 04/01 ; réunion parents-professeurs le 14/12 de 18h à 20h ; visite de tutorat Inspé « à confirmer » le 14/12 13h-14h posée sur le créneau option latin ; formations Inspé et Lyon 3 le 16/12)"
+      "agenda": "Agenda Google vérifié le 14/12 au matin (fenêtre 14/12-28/12 : créneaux des 3 cours confirmés (14/12, 18/12), aucune annulation ; vacances de Noël du 19/12 au 04/01 ; réunion parents-professeurs le 14/12 de 18h à 20h ; visite de tutorat Inspé « à confirmer » le 14/12 13h-14h posée sur le créneau option latin ; correction des copies du BB1 du 15 au 18/12 ; formations Inspé et Lyon 3 le 16/12)"
     },
     "arrete": "2026-12-06"
   },
@@ -43,12 +43,12 @@
         "unite": "h"
       },
       "progressionStatut": "en chantier",
-      "resume": "S2 « Imperium sine fine » : CR4 passé le 30/11, contrôle de lecture Énéide I-IV passé le 04/12 ; S3 lancée le 07/12 ; CR5 le 11/12, contrôle séq. 2 le 18/12.",
+      "resume": "S2 « Imperium sine fine » : contrôle de lecture Énéide I-IV passé le 04/12 ; CR5 passé le 11/12 avec correction du contrôle de lecture et traduction guidée Ecce Larentia 2.2 (publiés le 13/12) ; séance du 14/12 ; contrôle séq. 2 le 18/12.",
       "prochainJalon": {
         "date": "2026-12-18",
-        "txt": "Contrôle de 30-40 min sur la séquence 2 « Imperium sine fine » (ven. 18/12) ; déroulé du CR5 du 11/12 à confirmer à la saisie Pronote"
+        "txt": "Contrôle de 30-40 min sur la séquence 2 « Imperium sine fine » (ven. 18/12)"
       },
-      "dernierExportPronote": "2026-12-06"
+      "dernierExportPronote": "2026-12-13"
     },
     {
       "id": "spe",
@@ -294,6 +294,18 @@
       "fin": null,
       "type": "conference",
       "txt": "Inspé : UE3 Didactique (13h30-15h20) + visio didactique (15h40-17h30)"
+    },
+    {
+      "date": "2026-12-15",
+      "fin": "2026-12-18",
+      "type": "jalon-cours",
+      "txt": "Correction des copies du bac blanc n°1 (français)"
+    },
+    {
+      "date": "2026-12-15",
+      "fin": null,
+      "type": "jalon-cours",
+      "txt": "Faire une demande de sortie scolaire"
     }
   ]
 }
