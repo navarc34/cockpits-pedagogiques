@@ -43,10 +43,10 @@
         "unite": "h"
       },
       "progressionStatut": "en chantier",
-      "resume": "S2 « Imperium sine fine » : contrôle de lecture Énéide I-IV passé le 04/12 ; CR5 passé le 11/12 avec correction du contrôle de lecture et traduction guidée Ecce Larentia 2.2 (publiés le 13/12) ; séance du 14/12 ; contrôle séq. 2 le 18/12.",
+      "resume": "S2 « Imperium sine fine » : contrôle de lecture Énéide I-IV passé le 04/12 ; CR5 passé le 11/12 avec correction du contrôle de lecture et traduction guidée Ecce Larentia 2.2 (publiés le 13/12) ; séance du 14/12 ; contrôle séq. 2 le 08/01 (après les vacances de Noël).",
       "prochainJalon": {
-        "date": "2026-12-18",
-        "txt": "Contrôle de 30-40 min sur la séquence 2 « Imperium sine fine » (ven. 18/12)"
+        "date": "2027-01-08",
+        "txt": "Contrôle de 30-40 min sur la séquence 2 « Imperium sine fine » (ven. 08/01, après les vacances de Noël)"
       },
       "dernierExportPronote": "2026-12-13"
     },
@@ -306,6 +306,12 @@
       "fin": null,
       "type": "jalon-cours",
       "txt": "Faire une demande de sortie scolaire"
+    },
+    {
+      "date": "2027-01-08",
+      "fin": null,
+      "type": "jalon-cours",
+      "txt": "Contrôle de 30-40 min sur la séquence 2 « Imperium sine fine » (option latin)"
     }
   ]
 }

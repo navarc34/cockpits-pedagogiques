@@ -75,9 +75,9 @@
         "fait": true
       },
       {
-        "txt": "Préparer le contrôle de 30-40 min sur la séquence 2 (prévu le 18/12)",
-        "echeance": "18/12",
-        "dateEcheance": "2026-12-15",
+        "txt": "Préparer le contrôle de 30-40 min sur la séquence 2 (prévu le 08/01)",
+        "echeance": "08/01",
+        "dateEcheance": "2027-01-08",
         "fait": false
       }
     ],
@@ -214,9 +214,9 @@
       "id": "opt-jalon-cr5"
     },
     {
-      "date": "2026-12-18",
+      "date": "2027-01-08",
       "type": "controle",
-      "txt": "Contrôle de 30-40 min sur la séquence 2 « Imperium sine fine »",
+      "txt": "Contrôle de 30-40 min sur la séquence 2 « Imperium sine fine » (déplacé au 08/01 après les vacances de Noël)",
       "etat": "à venir",
       "id": "opt-jalon-controle-seq2"
     }
