@@ -2,12 +2,12 @@
   "meta": {
     "annee": "2026-2027",
     "lycee": "Lycée",
-    "maj": "18/12/2026",
+    "maj": "19/12/2026",
     "sources": {
-      "pronote": "Exports Pronote du 06/12/2026 (français, spé LLCA) et du 13/12/2026 (option latin)",
+      "pronote": "Exports Pronote du 18/12/2026 (français, option latin, spé LLCA)",
       "budget": "Créneaux de cours comptés dans l'agenda Google (année scolaire 2026-27)",
       "progressions": "Progressions annuelles validées / cadres de travail (Drive + Knowledge)",
-      "agenda": "Agenda Google vérifié le 18/12 au matin (fenêtre 18/12-01/01 : créneaux des 3 cours du 18/12 confirmés (option latin 8h-9h, français 10h-11h et 13h-14h [Q2], spé LLCA 15h-17h), aucune annulation ; pas de créneaux de cours les 16-17/12 (formations Inspé et Lyon 3 le 16/12) ; vacances de Noël du 19/12 au 04/01)"
+      "agenda": "Agenda Google vérifié le 19/12 au matin (fenêtre 19/12-02/01 : vacances de Noël jusqu'au 03/01, aucun créneau de cours ; rentrée lun. 04/01 — français 11h + 15h [Q1], option latin 13h, spé LLCA 16h ; Inspé Projet 8 + Numérique le 05/01 ; visio TD de grammaire grecque le 06/01 ; réunion parents-professeurs 2nde et 1ère le 08/01 ; aucune annulation)"
     },
     "arrete": "2026-12-06"
   },
@@ -24,12 +24,12 @@
         "unite": "h"
       },
       "progressionStatut": "établie",
-      "resume": "S2 Rimbaud lancée le 04/12 (diagnostic négation + rituel grammaire + passages à l'oral EL1/EL2). BB1 passé le 03/12 ; restitution des contrôles de lecture + passages à l'oral (EL2 ×1, EL3 ×2) le 07/12 ; séances des 11 et 14/12 (rendu du diagnostic négation attendu ; poésie : genre, versification, exercice Baudelaire) réalisées, à saisir dans Pronote ; contrôle Rimbaud + cursive le 18/12.",
+      "resume": "S2 Rimbaud : séances du 07 au 14/12 publiées (rituel négation, entrée dans le parcours, poétique rimbaldienne) ; EL4 « Le Dormeur du val » lancée en autonomie le 18/12 et contrôle de lecture Rimbaud + cursive passé le 18/12 (55 min, catégorie DS). Poursuite de l'EL4 à la rentrée (04/01) ; parcours de lecture de la S3 (Chrétien de Troyes) préparé pendant les vacances.",
       "prochainJalon": {
-        "date": "2026-12-18",
-        "txt": "Contrôle de lecture : Cahiers de Douai (Rimbaud) + cursive (Apollinaire ou Ponge) (ven. 18/12)"
+        "date": "2027-01-04",
+        "txt": "Rentrée : poursuite et fin de l'EL4 « Le Dormeur du val » (lun. 04/01)"
       },
-      "dernierExportPronote": "2026-12-06"
+      "dernierExportPronote": "2026-12-18"
     },
     {
       "id": "option",
@@ -43,12 +43,12 @@
         "unite": "h"
       },
       "progressionStatut": "en chantier",
-      "resume": "S2 « Imperium sine fine » : contrôle de lecture Énéide I-IV passé le 04/12 ; CR5 passé le 11/12 avec correction du contrôle de lecture et traduction guidée Ecce Larentia 2.2 (publiés le 13/12) ; séance du 14/12 réalisée (Larentia 2.2 + séq. 2 séance 3), à saisir dans Pronote ; contrôle séq. 2 le 08/01 (après les vacances de Noël).",
+      "resume": "S2 « Imperium sine fine » : séance 3 « Une main de fer sous un gant de velours » publiée (Res Gestae ch. 34, SPQR, res publica) ; correction des CR4/CR5 + Larentia II.2 le 18/12 (séance de 50 min, départ anticipé). Lecture Énéide V-VI pour le 04/01 ; CR6 et contrôle séq. 2 le 08/01.",
       "prochainJalon": {
         "date": "2027-01-08",
-        "txt": "Contrôle de 30-40 min sur la séquence 2 « Imperium sine fine » (ven. 08/01, après les vacances de Noël)"
+        "txt": "Contrôle rituel n° 6 + contrôle de 30-40 min sur la séquence 2 « Imperium sine fine » (ven. 08/01)"
       },
-      "dernierExportPronote": "2026-12-13"
+      "dernierExportPronote": "2026-12-18"
     },
     {
       "id": "spe",
@@ -62,12 +62,12 @@
         "unite": "h"
       },
       "progressionStatut": "en chantier (cadre non figé)",
-      "resume": "Séquence 2 Didon : séance 2 poursuivie (Via Latina 2.2, urbs/civitas, Vitruve/Timgad, pronoms is/ea/id). DS séq. 1 le 07/12 (55 min) ; CR5 passé le 14/12 (séance réalisée, à saisir dans Pronote) ; contrôle séq. 2 le 18/12.",
+      "resume": "Séq. 2 Didon : DS séq. 1 passé le 07/12, séances 2-3 publiées (Timgad, Élissa chez Justin) ; CR5 passé le 18/12 (corrigé en classe, effectif réduit) + ouverture culturelle « Troie » de Petersen. Lecture Énéide V-VI pour le 04/01 ; CR6 le 08/01.",
       "prochainJalon": {
-        "date": "2026-12-18",
-        "txt": "Contrôle séquence 2 « Didon » (ven. 18/12)"
+        "date": "2027-01-08",
+        "txt": "Contrôle rituel n° 6 (ven. 08/01) — lecture Énéide V-VI pendant les vacances"
       },
-      "dernierExportPronote": "2026-12-06"
+      "dernierExportPronote": "2026-12-18"
     }
   ],
   "prioritesGlobales": {
@@ -312,6 +312,24 @@
       "fin": null,
       "type": "jalon-cours",
       "txt": "Contrôle de 30-40 min sur la séquence 2 « Imperium sine fine » (option latin)"
+    },
+    {
+      "date": "2027-01-05",
+      "fin": null,
+      "type": "conference",
+      "txt": "Inspé : Projet 8 (8h) + Numérique (10h10)"
+    },
+    {
+      "date": "2027-01-06",
+      "fin": null,
+      "type": "conference",
+      "txt": "Visio : TD de grammaire grecque (14h)"
+    },
+    {
+      "date": "2027-01-08",
+      "fin": null,
+      "type": "conseil",
+      "txt": "Réunion parents-professeurs (2nde et 1ère)"
     }
   ]
 }

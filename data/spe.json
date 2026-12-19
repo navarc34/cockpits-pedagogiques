@@ -6,7 +6,7 @@
     "creneaux": "lun. 16h-18h · ven. 15h-17h",
     "rythme": "4 h/semaine",
     "couleur": "#5b7150",
-    "sourcePronote": "Export Pronote du 06/12/2026 (dossier ____EDT_EXPORTS_PRONOTE de la spécialité)",
+    "sourcePronote": "Export Pronote du 18/12/2026 (dossier ____EDT_EXPORTS_PRONOTE de la spécialité)",
     "sourceBudget": "Créneaux de l'agenda Google, année scolaire 2026-27 (2 h par créneau)",
     "arrete": "2026-12-06"
   },
@@ -21,7 +21,7 @@
       {
         "txt": "Séquence 2 « Didon, reine de Carthage » : séance 1 lancée (09/11) — documents distribués",
         "echeance": "en cours",
-        "fait": false
+        "fait": true
       },
       {
         "txt": "Séance visio du 13/11 : Ecce Larentia chap. 2 + fiche Virgile + préparation Didon",
@@ -56,8 +56,8 @@
       },
       {
         "txt": "Faire un point portfolio (attendu par les élèves)",
-        "echeance": "20/11",
-        "dateEcheance": "2026-11-20",
+        "echeance": "04/01",
+        "dateEcheance": "2027-01-04",
         "fait": true,
         "urgent": true
       },
@@ -84,36 +84,36 @@
         "txt": "Réviser le parfait actif de l'indicatif avec les élèves avant le CR5 (déroulé H44-45 du 06/12)",
         "echeance": "14/12",
         "dateEcheance": "2026-12-14",
-        "fait": false
+        "fait": true
       },
       {
         "txt": "Corriger les DS de la séquence 1 et rendre les copies",
-        "echeance": "14/12",
-        "dateEcheance": "2026-12-14",
+        "echeance": "04/01",
+        "dateEcheance": "2027-01-04",
         "fait": false
       },
       {
         "txt": "Faire le CR5 (parfait actif de l'indicatif)",
         "echeance": "14/12",
         "dateEcheance": "2026-12-14",
-        "fait": false
+        "fait": true
       },
       {
         "txt": "Point Timgad : distribution de la trace écrite élève + lien avec la séquence 2",
         "echeance": "14/12",
         "dateEcheance": "2026-12-14",
-        "fait": false
+        "fait": true
       },
       {
         "txt": "Commencer Justin (séquence 2, séance 3 : lecture et traduction)",
         "echeance": "14/12",
         "dateEcheance": "2026-12-14",
-        "fait": false
+        "fait": true
       },
       {
         "txt": "Faire un point portfolio (et récupérer les choix sur le drive du lycée)",
-        "echeance": "14/12",
-        "dateEcheance": "2026-12-14",
+        "echeance": "04/01",
+        "dateEcheance": "2027-01-04",
         "fait": false
       }
     ],
@@ -283,7 +283,7 @@
       "etat": "à venir"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-18",
       "type": "controle",
       "txt": "Contrôle rituel #5 (réviser le parfait — déroulé du 06/12) : verbes 1re-2e conj. + conjonctions, parfait actif, mythologie (14 dieux)",
       "etat": "réalisé",
@@ -292,9 +292,21 @@
     {
       "date": "2026-12-18",
       "type": "controle",
-      "txt": "Contrôle (50 min) sur la séquence 2 — Didon, reine de Carthage",
+      "txt": "Contrôle sur la séquence 2 « Didon » — prévu le 18/12, non réalisé à cette date (CR5 + ouverture culturelle) : à replacer",
       "etat": "à venir",
       "id": "spe-jalon-controle-seq2"
+    },
+    {
+      "date": "2027-01-04",
+      "type": "lecture",
+      "txt": "Rentrée : bilan de la lecture de l'Énéide (chants V-VI) demandée pour les vacances",
+      "etat": "à venir"
+    },
+    {
+      "date": "2027-01-08",
+      "type": "controle",
+      "txt": "Contrôle rituel n° 6 (programme identique au CR5)",
+      "etat": "à venir"
     }
   ],
   "vacances": [
@@ -962,43 +974,80 @@
       "date": "2026-12-07",
       "time": "16:00",
       "hours": 2,
-      "titre": "",
-      "statut": "à saisir",
+      "titre": "DS séquence 1 : Gouverner — du mythe à l'histoire, quel prince idéal ?",
+      "statut": "publié",
       "theme": "",
-      "cat": "",
-      "contenu": "",
-      "resume": "",
-      "elements": [],
+      "cat": "Devoir sur table DS ",
+      "contenu": "Contrôle de 55 minutes en deux parties : questions sur le cours (fondation de Rome, meurtre de Rémus et pomerium ; conceptions du prince idéal chez Quinte-Curce, Rabelais, Machiavel, Suétone, Pline ; Auguste : repères, portrait, représentation du pouvoir ; mot-concept auctoritas) et partie rédactionnelle (paragraphe argumenté) à partir de deux textes, l'un antique et l'autre moderne.",
+      "resume": "DS séq. 1 (55 min) : questions + paragraphe argumenté.",
+      "elements": [
+        "Construire et développer une réflexion personnelle de type essai",
+        "Construire une synthèse à partir de plusieurs textes ou documents",
+        "Connaître et mobiliser œuvres, genres, mythes, figures et notions majeures de l'Antiquité",
+        "Étudier étymologie, familles de mots et mots-concepts"
+      ],
       "afaire": [],
-      "absents": 0
+      "absents": 1
     },
     {
       "date": "2026-12-11",
       "time": "15:00",
       "hours": 2,
-      "titre": "",
-      "statut": "à saisir",
+      "titre": "Séq. 2 Didon : séance 2 (suite), Didon fondatrice, de l'exil à la cité",
+      "statut": "publié",
       "theme": "",
       "cat": "",
-      "contenu": "",
-      "resume": "",
-      "elements": [],
+      "contenu": "Correction du contrôle de lecture sur l'Énéide chants 1-4 ; travail d'oralisation et de traduction (Via Latina 2.2) pour automatiser la traduction ; séance 2 : problématique — comment une fondation mythique devient-elle le modèle d'une cité organisée ? Fin du documentaire sur Timgad et trace écrite « Timgad : fonder une cité, étendre une civilisation » (colonie de Trajan en Numidie, plan en damier, cardo et decumanus, forum, romanisation et influences réciproques, urbs/civitas) ; introduction à la séance 3 par un extrait de Justin : pourquoi Justin et Virgile racontent-ils différemment l'histoire de Didon ?",
+      "resume": "Correction contrôle Énéide + Timgad (trace écrite) + introduction Justin.",
+      "elements": [
+        "Construire et justifier une traduction",
+        "Comparer textes, traductions, images, objets ou représentations",
+        "Connaître les grands repères de l’histoire grecque et romaine",
+        "Méditerranée : conflits, influences et échanges"
+      ],
       "afaire": [],
-      "absents": 0
+      "absents": 1
     },
     {
       "date": "2026-12-14",
       "time": "16:00",
       "hours": 2,
-      "titre": "",
-      "statut": "à saisir",
+      "titre": "Séq. 2 Didon : séance 3, Élissa chez Justin, une autre version du mythe",
+      "statut": "publié",
       "theme": "",
       "cat": "",
-      "contenu": "",
-      "resume": "",
-      "elements": [],
+      "contenu": "Langue : traduction de Via Latina 2.2, exercices de compréhension en latin, réinvestissement des acquis morphologiques et syntaxiques. Séance 3 : lecture et étude du récit de Justin (Histoires philippiques, XVIII) sur Élissa et la fondation de Carthage ; confrontation des récits de Justin et de Virgile (éléments communs, divergences) ; représentations de Didon (femme de pouvoir, reine fondatrice, épouse fidèle, héroïne tragique) ; mise en évidence des choix narratifs et de leurs enjeux littéraires, historiques et politiques.",
+      "resume": "Élissa chez Justin ; confrontation Justin/Virgile.",
+      "elements": [
+        "Comparer textes, traductions, images, objets ou représentations",
+        "Interpréter un texte en mobilisant langue, contexte et culture",
+        "Lire et oraliser un texte latin",
+        "Méditerranée : conflits, influences et échanges"
+      ],
       "afaire": [],
       "absents": 0
+    },
+    {
+      "date": "2026-12-18",
+      "time": "15:00",
+      "hours": 2,
+      "titre": "Contrôle rituel n° 5 + ouverture culturelle : le monde homérique au cinéma (Troie, 2004)",
+      "statut": "publié",
+      "theme": "",
+      "cat": "",
+      "contenu": "Contrôle rituel (vocabulaire fiche 1, cas et fonctions, 1re-2e déclinaisons, parfait actif, mythologie, traduction de deux phrases latines), corrigé immédiatement en classe compte tenu de l'effectif réduit. Ouverture culturelle : projection du premier tiers de Troie de Wolfgang Petersen (2004) et échanges : confrontation avec les découvertes archéologiques de Schliemann à Troie et Mycènes (palais d'Agamemnon, porte des Lions, masque d'Agamemnon), rappels sur les héros, les dieux et l'organisation politique du monde homérique, origines et enjeux de la guerre de Troie, mise en perspective de l'épopée homérique et de son influence sur l'Énéide.",
+      "resume": "CR5 corrigé en classe + projection-discussion « Troie » (Petersen, 2004).",
+      "elements": [
+        "Connaître et mobiliser œuvres, genres, mythes, figures et notions majeures de l'Antiquité",
+        "Construire et justifier une traduction",
+        "Identifier et analyser formes, fonctions et structures syntaxiques",
+        "Méditerranée : conflits, influences et échanges"
+      ],
+      "afaire": [
+        "04/01 : lecture de l'Énéide pendant les vacances — chant V (résumé), chant VI (intégral) ; retenir un épisode marquant",
+        "08/01 : contrôle rituel n° 6 (programme identique au CR5)"
+      ],
+      "absents": 1
     }
   ],
   "programme": [
