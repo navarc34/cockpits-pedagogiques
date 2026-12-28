@@ -2,12 +2,12 @@
   "meta": {
     "annee": "2026-2027",
     "lycee": "Lycée",
-    "maj": "19/12/2026",
+    "maj": "28/12/2026",
     "sources": {
       "pronote": "Exports Pronote du 18/12/2026 (français, option latin, spé LLCA)",
       "budget": "Créneaux de cours comptés dans l'agenda Google (année scolaire 2026-27)",
       "progressions": "Progressions annuelles validées / cadres de travail (Drive + Knowledge)",
-      "agenda": "Agenda Google vérifié le 19/12 au matin (fenêtre 19/12-02/01 : vacances de Noël jusqu'au 03/01, aucun créneau de cours ; rentrée lun. 04/01 — français 11h + 15h [Q1], option latin 13h, spé LLCA 16h ; Inspé Projet 8 + Numérique le 05/01 ; visio TD de grammaire grecque le 06/01 ; réunion parents-professeurs 2nde et 1ère le 08/01 ; aucune annulation)"
+      "agenda": "Agenda Google vérifié le 28/12 au matin (fenêtre 28/12-11/01 : vacances de Noël jusqu'au 03/01, aucun créneau de cours pendant les vacances ; reprise lun. 04/01 — français 11h + 15h [Q1], option latin 13h, spé LLCA 16h-18h ; cours du ven. 08/01 (option 8h, français 10h, spé 15h-17h) et du lun. 11/01 (français 11h, option 13h, spé 16h-18h) confirmés ; Inspé Projet 8 + Numérique le 05/01 ; visio TD de grammaire grecque le 06/01 ; réunion parents-professeurs 2nde et 1ère le 08/01 ; aucune annulation)"
     },
     "arrete": "2026-12-06"
   },
