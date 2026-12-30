@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "application": {
+    "name": "Cockpits pédagogiques",
+    "version": "0.2.0-beta.2",
+    "channel": "beta",
+    "releasedOn": "2026-11-14",
+    "status": "en développement",
+    "changelog": "CHANGELOG.md"
+  },
+  "data": {
+    "revision": "2026-12-30.1",
+    "arrete": "2026-12-06",
+    "lastSuccessfulSync": "2026-12-30T06:08:07.127Z",
+    "collection": "automatisée",
+    "sources": [
+      "Pronote",
+      "Bilans de séances",
+      "Dossiers Hn",
+      "Progressions et ressources pédagogiques"
+    ],
+    "note": "Révision décrivant les données publiées. Collecte automatisée active depuis le 14/11/2026 (2 exécutions/jour via tâches planifiées Vibe) ; révision incrémentée à chaque instantané poussé."
+  },
+  "planning": {
+    "fr": {
+      "status": "brouillon",
+      "policy": "Trajectoire indicative et objectifs à valider"
+    },
+    "option": {
+      "status": "en construction",
+      "policy": "Scénarios évolutifs sans allocation annuelle imposée"
+    },
+    "spe": {
+      "status": "en construction",
+      "policy": "Scénarios évolutifs sans allocation annuelle imposée"
+    }
+  }
+}
