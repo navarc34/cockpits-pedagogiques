@@ -2,12 +2,12 @@
   "meta": {
     "annee": "2026-2027",
     "lycee": "Lycée",
-    "maj": "30/12/2026",
+    "maj": "31/12/2026",
     "sources": {
-      "pronote": "Exports Pronote du 18/12/2026 (français, option latin, spé LLCA)",
+      "pronote": "Exports Pronote du 18/12/2026 (français, option latin, spé LLCA) — aucun export plus récent au 31/12",
       "budget": "Créneaux de cours comptés dans l'agenda Google (année scolaire 2026-27)",
       "progressions": "Progressions annuelles validées / cadres de travail (Drive + Knowledge)",
-      "agenda": "Agenda Google vérifié le 30/12 au matin (fenêtre 30/12-13/01 : vacances de Noël jusqu'au 03/01, aucun créneau de cours pendant les vacances ; reprise lun. 04/01 — français 11h + 15h [Q1], option latin 13h, spé LLCA 16h-18h ; cours du ven. 08/01 (option 8h, français 10h, spé 15h-17h) et du lun. 11/01 (français 11h, option 13h, spé 16h-18h) confirmés ; Inspé Projet 8 + Numérique le 05/01 ; visio TD de grammaire grecque le 06/01 ; réunion parents-professeurs 2nde et 1ère le 08/01 ; Inspé Projet 9 + Numérique le 12/01 ; réunion parents-professeurs 2nde et 1ère le 12/01 ; visio TD de grammaire grecque le 13/01 (14h-16h15) ; aucune annulation)"
+      "agenda": "Agenda Google vérifié le 31/12 au matin (fenêtre 31/12-14/01 : vacances de Noël jusqu'au 03/01, aucun créneau de cours pendant les vacances ; reprise lun. 04/01 — français 11h + 15h [Q1], option latin 13h, spé LLCA 16h-18h ; cours du ven. 08/01 (option 8h, français 10h, spé 15h-17h) et du lun. 11/01 (français 11h, option 13h, spé 16h-18h) confirmés ; Inspé Projet 8 + Numérique le 05/01 ; visio TD de grammaire grecque le 06/01 ; réunion parents-professeurs 2nde et 1ère le 08/01, avec rendez-vous individuels de 17h à 19h ; Inspé Projet 9 + Numérique le 12/01 ; réunion parents-professeurs 2nde et 1ère le 12/01 ; visio TD de grammaire grecque le 13/01 (14h-16h15) ; aucune annulation)"
     },
     "arrete": "2026-12-06"
   },
@@ -329,7 +329,7 @@
       "date": "2027-01-08",
       "fin": null,
       "type": "conseil",
-      "txt": "Réunion parents-professeurs (2nde et 1ère)"
+      "txt": "Réunion parents-professeurs (2nde et 1ère) + rendez-vous individuels (17h-19h)"
     },
     {
       "date": "2027-01-12",
