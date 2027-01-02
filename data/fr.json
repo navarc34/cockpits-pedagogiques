@@ -126,6 +126,21 @@
         "echeance": "18/12",
         "dateEcheance": "2026-12-18",
         "fait": true
+      },
+      {
+        "txt": "BB1 : mettre à disposition des élèves le corrigé détaillé de référence (finaliser sa diffusion, en PDF si nécessaire)",
+        "echeance": "à planifier (TO_DO H40-41 du 01/01)",
+        "fait": false
+      },
+      {
+        "txt": "Contrôle de lecture Rimbaud (18/12) : mettre à disposition des élèves le corrigé de référence",
+        "echeance": "à planifier (TO_DO H40-41 du 01/01)",
+        "fait": false
+      },
+      {
+        "txt": "Contrôle de lecture Rimbaud : consacrer 15 minutes à la restitution collective en classe",
+        "echeance": "à planifier (TO_DO H40-41 du 01/01)",
+        "fait": false
       }
     ],
     "moyen": [
@@ -193,6 +208,18 @@
       {
         "txt": "Prévoir un questionnaire de lecture sensiblement plus long pour Rimbaud que pour les autres œuvres au programme (Apollinaire, Ponge, Baudelaire)",
         "echeance": "T2 (todo H36 du 11/12)"
+      },
+      {
+        "txt": "Réinvestir les intuitions littéraires des élèves (contrôle de lecture Rimbaud) dans l'apprentissage du commentaire et de l'explication linéaire",
+        "echeance": "T2 (TO_DO H40-41 du 01/01)"
+      },
+      {
+        "txt": "Comparer longitudinalement les résultats des contrôles de lecture de Graffigny et de Rimbaud (appropriation personnelle des œuvres)",
+        "echeance": "T2 (TO_DO H40-41 du 01/01)"
+      },
+      {
+        "txt": "Exploiter les résultats du contrôle de lecture Rimbaud pour améliorer l'app de révision (éviter une mémorisation trop mécanique) et tirer les enseignements de la gestion du temps pour les prochains contrôles de lecture",
+        "echeance": "T2 (TO_DO H40-41 du 01/01)"
       }
     ],
     "long": [
